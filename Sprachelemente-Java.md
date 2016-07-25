@@ -1,4 +1,4 @@
-Erster unvollständiger Entwurf eines Klassendiagramms für Java-Sprachelemente.
+![UML-Klassendiagramm mit Java Sprachelementen](https://github.com/matthiasseifert/shiny-robot/blob/master/Additional_Files/java-elements.png?raw=true)Erster unvollständiger Entwurf eines Klassendiagramms für Java-Sprachelemente.
 
 Aktuell fehlen noch 
 - die meisten Felder der Klassen
